@@ -1,0 +1,129 @@
+{
+  "username": "Islam-Shahat",
+  "name": "ISLAM",
+  "role": "Full Stack Developer (MERN)",
+  "location": "Qena, Egypt",
+  "tagline": "Building Scalable Web Apps · Clean Design & Code",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0,
+    "top": 0,
+    "width": 400,
+    "height": 400
+  },
+  "about": [
+    {
+      "msg": "building full-stack web apps with React & Node.js",
+      "date": "today"
+    },
+    {
+      "msg": "shipped Enactus Qena Portal with React + Supabase",
+      "date": "Nov 2026"
+    },
+    {
+      "msg": "shipped Car_OBD, Arabic OBD-II app (Tauri + React)",
+      "date": "Nov 2026"
+    },
+    {
+      "msg": "joined GitHub, started building on the web",
+      "date": "May 2025"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS3", "icon": "siCss" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Bootstrap", "icon": "siBootstrap" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Figma", "icon": "siFigma" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Express", "icon": "siExpress" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "C", "icon": "siC" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "Rust", "icon": "siRust" },
+    { "name": "Tauri", "icon": "siTauri" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Postman", "icon": "siPostman" },
+    { "name": "Notion", "icon": "siNotion" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "Enactus",
+      "url": "https://github.com/Islam-Shahat/Enactus",
+      "demo": "https://enactus-ashy.vercel.app",
+      "desc": "Official bilingual portal and operations dashboard for Enactus Qena built with React and Supabase.",
+      "lang": "JavaScript",
+      "tags": ["React", "Supabase", "Vite"]
+    },
+    {
+      "name": "Aswan-Nature",
+      "url": "https://github.com/Islam-Shahat/Aswan-Nature",
+      "demo": "https://aswan-nature.vercel.app",
+      "desc": "Bilingual ecotourism and birdwatching platform celebrating Aswan's Nile wildlife and heritage.",
+      "lang": "JavaScript",
+      "tags": ["React", "Tailwind", "Vite"]
+    },
+    {
+      "name": "Car_OBD",
+      "url": "https://github.com/Islam-Shahat/Car_OBD",
+      "desc": "Offline-first Arabic OBD-II car diagnostics desktop app for Windows built with Tauri and React.",
+      "lang": "TypeScript",
+      "tags": ["Tauri", "React", "Rust"]
+    },
+    {
+      "name": "ISS7-Portfolio",
+      "url": "https://github.com/Islam-Shahat/ISS7-Portfolio",
+      "desc": "Full-stack personal portfolio with separate React client, Node.js server, and API layers.",
+      "lang": "JavaScript",
+      "tags": ["React", "Node.js", "Express"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sub": "Islam-Shahat",
+      "url": "https://github.com/Islam-Shahat",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "islam-shahat",
+      "url": "https://www.linkedin.com/in/islam-shahat",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "sub": "@islam___shahat",
+      "url": "https://www.instagram.com/islam___shahat",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "Email",
+      "sub": "say hello",
+      "url": "mailto:eslamshahat2006@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "WhatsApp",
+      "sub": "chat with me",
+      "url": "https://wa.me/201557523934",
+      "icon": "siWhatsapp"
+    },
+    {
+      "label": "Facebook",
+      "sub": "eng.eslam.1426",
+      "url": "https://www.facebook.com/eng.eslam.1426",
+      "icon": "siFacebook"
+    }
+  ],
+  "timezone": "Africa/Cairo"
+}
